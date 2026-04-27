@@ -1,0 +1,7 @@
+{
+    "diagnosticSeverityOverrides": {
+        "reportUnknownMemberType": "none",
+        "reportUnknownVariableType": "none",
+        "reportAttributeAccessIssue": "none"
+    }
+}
